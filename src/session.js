@@ -16,7 +16,7 @@ const cycle=(a,i)=>a[(i+1)%a.length]
 export const riding=screen=>screen==='ride'||screen==='tutorial'
 export function model(params){
   const coarse=matchMedia('(pointer: coarse)').matches
-  const data=readSave(undefined,coarse?'low':'high')
+  const data=readSave(undefined,coarse?'balanced':'high')
   const {settings}=data
   if(['low','balanced','high'].includes(params.get('quality')))settings.quality=params.get('quality')
   if(params.has('distortion')&&Number.isFinite(+params.get('distortion')))settings.distortion=clamp(+params.get('distortion'))

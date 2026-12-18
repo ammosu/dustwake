@@ -21,7 +21,7 @@
 - **Play offline** by opening `dist/index.html` in a browser with WebGL 2 and hardware acceleration. That one file contains the game. Press a key or tap a control to enable sound.
 - **Run from source** with `npm run serve` from the project root, then open [the local game](http://127.0.0.1:5173/). The development page uses native modules and the local import map. Open it through the server. Dependencies are already installed in the supplied workspace. For a fresh checkout, run `npm ci --cache .work/npm-cache` first.
 - **Rebuild** with `npm run build`. The in-process bundler in [tools/build.mjs](tools/build.mjs) inlines the minified module into the HTML. No asset server is needed for the result.
-- **Language and comfort** are available from the title. Select **繁中** for Traditional Chinese or **EN** for English. For a steadier view choose Chase, switch Camera shake off and reduce Lens distortion. Balanced and Low reduce drawing resolution, shadow detail and multisampling. Coarse-pointer devices start on Low.
+- **Language and comfort** are available from the title. Select **繁中** for Traditional Chinese or **EN** for English. For a steadier view choose Chase, switch Camera shake off and reduce Lens distortion. Balanced and Low reduce drawing resolution, shadow detail and multisampling. Touch devices start on Balanced, which renders at up to 1.5 times the CSS resolution there; High goes up to 2 times.
 
 For a first ride, choose **Learn to ride**. The bike waits for each input. The three lessons teach a no-hander at Sun Skip, a backflip at Sweet Spot and a barspin with a 360 over The Mouth. Then try **Free ride → Honeycomb** with the Guide ghost. For a quick competition start, press Enter three times from the title.
 

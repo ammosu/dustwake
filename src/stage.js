@@ -42,7 +42,10 @@ export function stage(m,params) {
     const low=quality==='low',medium=quality==='balanced'
     const w=innerWidth,h=innerHeight
     const pixels=low?890000:medium?1700000:2300000
-    const scale=Math.min(Math.sqrt(pixels/(w*h)),low?(m.coarse?1:.75):medium?.9:Math.min(devicePixelRatio,1.5))
+    // Phones have few CSS pixels but dense screens: let Balanced and High use
+    // more of the native density there. The pixel budget above still applies.
+    const cap=low?(m.coarse?1:.75):medium?(m.coarse?Math.min(devicePixelRatio,1.5):.9):Math.min(devicePixelRatio,m.coarse?2:1.5)
+    const scale=Math.min(Math.sqrt(pixels/(w*h)),cap)
     renderer.setSize(Math.round(w*scale),Math.round(h*scale),false)
     // Spend extra pixels on the wide-angle centre crop only while there
     // is room in the frame budget. Keep edge coverage at all High sizes.
