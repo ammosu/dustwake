@@ -1,0 +1,58 @@
+﻿
+> freeride-descent@0.1.0 test
+> node tests/run.mjs
+
+PASS pause profile follows the live route and shows approach speeds before every gap
+PASS keyboard, gamepad, mouse, touch and input cancellation
+PASS compact ghost recordings round-trip through separate bounded saves
+PASS ghost timing follows branch, section start and retry without giving away a lead
+PASS custom layouts drive the bike and edit capture consumes button presses
+PASS binding swaps round-trip and damaged layouts keep every action reachable
+PASS timing lane, arch and run-out contain hard turns on either side
+PASS an airborne finish preserves the vertical arc in the film
+PASS terrain is finite across the venue and continuous at the edges
+PASS Honeycomb completes on player inputs at 120 Hz
+PASS Honeycomb has a contiguous speed window at every feature
+PASS Splinter completes on player inputs at 120 Hz
+PASS Splinter has a contiguous speed window at every feature
+PASS Gravewind completes on player inputs at 120 Hz
+PASS Gravewind has a contiguous speed window at every feature
+PASS landing grades respond to impact and attitude
+PASS steering through a lip, preparing the next turn and deliberate aerial inputs
+PASS approach cues work on delayed pedals and never ask for an airborne fork turn
+PASS a rider can pedal from a stop in the roller after Stepwell
+PASS full-speed spin and grab cues leave a quarter second to respond
+PASS default assist absorbs a late turn and a spin still works with diagonal stick drift
+PASS two different tricks can be chained across the recovery of a barspin
+PASS a backflip and a reverse frontflip are two completed turns
+PASS a glancing contact inside a gap or against a drop face is a crash
+PASS signed approach speeds work at both ends of each gap board
+PASS steering is needed, skids separate wheel speeds and recorded wheel angles persist
+PASS Honeycomb exhibition, playback and approach gates
+PASS Splinter exhibition, playback and approach gates
+PASS Gravewind exhibition, playback and approach gates
+PASS a late grab and crossed-up wheels are risky, deliberate releases bank moves
+PASS a saved sideways landing realigns over several frames in the helmet and the recording
+PASS all nine approach and fork combinations transfer the line, gates and score
+PASS a right turn as the trails split stays on the selected right line
+PASS amplitude, style, control and fluidity have the expected order
+PASS the style judge rewards variety throughout the run and limits flat hops
+PASS adding a move never reduces later style, even in a crowded combo
+PASS committed bar and frame tricks require a new press on the next lip
+PASS best of two, independent records and resilient storage
+PASS riding kits follow eligible marks, including two rewards on one run
+PASS one clean solution for every takeoff, with no credit for missing a move
+PASS the double rotation cue waits until the last turn
+PASS challenge sessions keep stars separate from runs and award the kit exactly once
+PASS live position agrees with the results through ties, a DNF and a switch of line
+PASS two attempts keep their scores and films when changing line or going back
+PASS judge notes select a real takeoff and go straight to the matching practice film
+PASS crash review keeps the checkpoint and returns to the unsubmitted run
+PASS jump practice reaches all 23 recorded takeoffs and preserves the event
+PASS leaving the advanced lesson offers the first line, continuing keeps that section
+PASS lesson holds for input, banks the no-hander and lands on the shared ridge
+PASS the two optional lessons pause for input and bank the promised tricks
+PASS camera cuts see the subject, follow the biggest move and preserve the finish clock
+PASS replay marks seek to approaches in motion and to air while paused
+PASS crash footage continues after the last scored frame
+53 checks passed

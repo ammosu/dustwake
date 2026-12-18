@@ -1,0 +1,151 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ms": 11
+  },
+  {
+   "ms": 123
+  },
+  {
+   "ms": 138
+  },
+  {
+   "ms": 63
+  },
+  {
+   "ms": 93
+  },
+  {
+   "ms": 96
+  },
+  {
+   "ms": 139
+  },
+  {
+   "ms": 62
+  },
+  {
+   "ms": 1
+  },
+  {
+   "ms": 4303
+  },
+  {
+   "ms": 266
+  },
+  {
+   "ms": 10512
+  },
+  {
+   "ms": 324
+  },
+  {
+   "ms": 14312
+  },
+  {
+   "ms": 351
+  },
+  {
+   "ms": 15209
+  },
+  {
+   "ms": 300
+  },
+  {
+   "ms": 14602
+  },
+  {
+   "ms": 280
+  },
+  {
+   "ms": 13100
+  },
+  {
+   "ms": 340
+  },
+  {
+   "ms": 9009
+  },
+  {
+   "ms": 256
+  },
+  {
+   "ms": 1
+  },
+  {
+   "ms": 1,
+   "result": {
+    "keyDowns": {
+     "KeyW": 26,
+     "KeyA": 35,
+     "KeyD": 33,
+     "KeyJ": 5,
+     "KeyS": 28,
+     "KeyL": 2
+    },
+    "maxSpeed": 83,
+    "wide": 0,
+    "drift": 1,
+    "decisions": 573,
+    "landings": [
+     [
+      48,
+      53,
+      "clean"
+     ],
+     [
+      222,
+      61.9,
+      "clean"
+     ],
+     [
+      410,
+      60,
+      "clean"
+     ],
+     [
+      560,
+      59.1,
+      "clean"
+     ],
+     [
+      737,
+      54.8,
+      "clean"
+     ],
+     [
+      891,
+      56.5,
+      "clean"
+     ],
+     [
+      1126,
+      51.8,
+      "clean"
+     ]
+    ],
+    "farthest": 1200,
+    "takeoff": 51.8,
+    "crash": "",
+    "passed": true,
+    "time": 76.42,
+    "points": 72.5,
+    "done": true,
+    "screen": "results"
+   }
+  }
+ ],
+ "console": [],
+ "errors": [],
+ "shots": [
+  "out/keyboard/1/key0.png",
+  "out/keyboard/1/key1.png",
+  "out/keyboard/1/key2.png",
+  "out/keyboard/1/key3.png",
+  "out/keyboard/1/key4.png",
+  "out/keyboard/1/key5.png",
+  "out/keyboard/1/key6.png"
+ ],
+ "ms": 85891
+}

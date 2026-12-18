@@ -1,0 +1,175 @@
+{
+  "timeoutMs": 235000,
+  "size": [
+    1536,
+    864
+  ],
+  "url": "/dist/index.html",
+  "steps": [
+    {
+      "waitFor": "window.game && game.ready"
+    },
+    {
+      "press": "Enter"
+    },
+    {
+      "wait": 150
+    },
+    {
+      "press": "Enter"
+    },
+    {
+      "wait": 150
+    },
+    {
+      "eval": "[game.debug.model().screen,game.debug.model().mode,game.debug.model().attempt,game.debug.model().line,game.debug.model().runs.map(r=>[r.line,r.finished,r.marks.total,r.clean,r.moves,r.time])]"
+    },
+    {
+      "eval": "game.debug.auto(true,true)"
+    },
+    {
+      "press": "Enter"
+    },
+    {
+      "wait": 3550
+    },
+    {
+      "shot": "out/bench/event/crest.png"
+    },
+    {
+      "wait": 5000
+    },
+    {
+      "press": "KeyC"
+    },
+    {
+      "wait": 11300
+    },
+    {
+      "shot": "out/bench/event/honey.png"
+    },
+    {
+      "wait": 35000
+    },
+    {
+      "wait": 14000
+    },
+    {
+      "waitFor": "game.debug.model().screen==='results'"
+    },
+    {
+      "eval": "[game.debug.model().screen,game.debug.model().mode,game.debug.model().attempt,game.debug.model().line,game.debug.model().runs.map(r=>[r.line,r.finished,r.marks.total,r.clean,r.moves,r.time])]"
+    },
+    {
+      "shot": "out/bench/event/one.png"
+    },
+    {
+      "eval": "game.debug.action(\"select\")"
+    },
+    {
+      "wait": 150
+    },
+    {
+      "press": "ArrowDown"
+    },
+    {
+      "wait": 150
+    },
+    {
+      "press": "ArrowDown"
+    },
+    {
+      "wait": 150
+    },
+    {
+      "press": "Enter"
+    },
+    {
+      "wait": 150
+    },
+    {
+      "eval": "[game.debug.model().screen,game.debug.model().mode,game.debug.model().attempt,game.debug.model().line,game.debug.model().runs.map(r=>[r.line,r.finished,r.marks.total,r.clean,r.moves,r.time])]"
+    },
+    {
+      "eval": "game.debug.auto(true,true)"
+    },
+    {
+      "press": "Enter"
+    },
+    {
+      "wait": 5100
+    },
+    {
+      "press": "KeyC"
+    },
+    {
+      "wait": 1000
+    },
+    {
+      "shot": "out/bench/event/air.png"
+    },
+    {
+      "wait": 25200
+    },
+    {
+      "shot": "out/bench/event/cliff.png"
+    },
+    {
+      "wait": 25500
+    },
+    {
+      "shot": "out/bench/event/approach.png"
+    },
+    {
+      "wait": 14500
+    },
+    {
+      "waitFor": "game.debug.model().screen==='results'"
+    },
+    {
+      "eval": "[game.debug.model().screen,game.debug.model().mode,game.debug.model().attempt,game.debug.model().line,game.debug.model().runs.map(r=>[r.line,r.finished,r.marks.total,r.clean,r.moves,r.time])]"
+    },
+    {
+      "shot": "out/bench/event/two.png"
+    },
+    {
+      "eval": "game.debug.action(\"recap\")"
+    },
+    {
+      "wait": 200
+    },
+    {
+      "eval": "[game.debug.model().screen,game.debug.model().mode,game.debug.model().attempt,game.debug.model().line,game.debug.model().runs.map(r=>[r.line,r.finished,r.marks.total,r.clean,r.moves,r.time])]"
+    },
+    {
+      "shot": "out/bench/event/recap.png"
+    },
+    {
+      "eval": "game.debug.action(\"replay\")"
+    },
+    {
+      "wait": 1000
+    },
+    {
+      "press": "ArrowUp"
+    },
+    {
+      "wait": 800
+    },
+    {
+      "eval": "[game.debug.model().screen,game.debug.model().mode,game.debug.model().attempt,game.debug.model().line,game.debug.model().runs.map(r=>[r.line,r.finished,r.marks.total,r.clean,r.moves,r.time])]"
+    },
+    {
+      "shot": "out/bench/event/movie.png"
+    },
+    {
+      "press": "Escape"
+    },
+    {
+      "wait": 220
+    },
+    {
+      "eval": "[game.debug.model().screen,game.debug.model().mode,game.debug.model().attempt,game.debug.model().line,game.debug.model().runs.map(r=>[r.line,r.finished,r.marks.total,r.clean,r.moves,r.time])]"
+    }
+  ]
+}

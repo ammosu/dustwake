@@ -1,0 +1,341 @@
+{
+ "ok": true,
+ "console": [],
+ "errors": [],
+ "shots": [
+  "out/devices/pad-0-first.png",
+  "out/devices/pad-0-approach.png",
+  "out/devices/pad-0-last.png",
+  "out/devices/pad-0-result.png",
+  "out/devices/pad-1-first.png",
+  "out/devices/pad-1-approach.png",
+  "out/devices/pad-1-last.png",
+  "out/devices/pad-1-result.png",
+  "out/devices/pad-2-first.png",
+  "out/devices/pad-2-approach.png",
+  "out/devices/pad-2-last.png",
+  "out/devices/pad-2-result.png"
+ ],
+ "ms": 83669,
+ "runs": [
+  {
+   "device": "pad",
+   "name": "Honeycomb",
+   "rate": 3,
+   "inputs": {
+    "steer": 842,
+    "pedal": 581,
+    "rear": 7,
+    "front": 634,
+    "grab": 48,
+    "pump": 28
+   },
+   "samples": 1518,
+   "corrections": 240,
+   "calibration": [
+    [
+     0.5,
+     0.67,
+     0,
+     1
+    ],
+    [
+     -0.5,
+     0,
+     0.39,
+     0
+    ]
+   ],
+   "maxContacts": 0,
+   "maxSpeed": 76,
+   "maxDrift": 0.4,
+   "offLine": 0,
+   "s": 1200,
+   "maxPreload": 0.96,
+   "maxSkid": 0.93,
+   "assist": 0.9,
+   "time": 76.02,
+   "points": 71.7,
+   "tricks": 8,
+   "landings": [
+    [
+     48,
+     1.07,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     186,
+     1.34,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     337,
+     1.06,
+     "clean",
+     [
+      "onefoot"
+     ]
+    ],
+    [
+     422,
+     1.16,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     591,
+     2.24,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     749,
+     0.92,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     936,
+     1.23,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     1126,
+     2.13,
+     "clean",
+     [
+      "onefoot"
+     ]
+    ]
+   ],
+   "passed": true,
+   "screen": "results",
+   "done": true
+  },
+  {
+   "device": "pad",
+   "name": "Splinter",
+   "rate": 3,
+   "inputs": {
+    "steer": 1001,
+    "pedal": 805,
+    "rear": 7,
+    "front": 496,
+    "grab": 41,
+    "pump": 27
+   },
+   "samples": 1562,
+   "corrections": 268,
+   "calibration": [
+    [
+     0.5,
+     0.67,
+     0,
+     1
+    ],
+    [
+     -0.5,
+     0,
+     0.39,
+     0
+    ]
+   ],
+   "maxContacts": 0,
+   "maxSpeed": 76,
+   "maxDrift": 0.67,
+   "offLine": 0,
+   "s": 1200,
+   "maxPreload": 0.96,
+   "maxSkid": 0.93,
+   "assist": 0.9,
+   "time": 78.23,
+   "points": 74,
+   "tricks": 7,
+   "landings": [
+    [
+     48,
+     1.04,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     222,
+     1.27,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     410,
+     1.07,
+     "clean",
+     [
+      "onefoot"
+     ]
+    ],
+    [
+     560,
+     1.47,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     737,
+     1.62,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     891,
+     2.15,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     1126,
+     2.06,
+     "clean",
+     [
+      "barspin"
+     ]
+    ]
+   ],
+   "passed": true,
+   "screen": "results",
+   "done": true
+  },
+  {
+   "device": "pad",
+   "name": "Gravewind",
+   "rate": 3,
+   "inputs": {
+    "steer": 858,
+    "pedal": 784,
+    "rear": 7,
+    "front": 454,
+    "grab": 47,
+    "pump": 39
+   },
+   "samples": 1578,
+   "corrections": 239,
+   "calibration": [
+    [
+     0.5,
+     0.67,
+     0,
+     1
+    ],
+    [
+     -0.5,
+     0,
+     0.39,
+     0
+    ]
+   ],
+   "maxContacts": 0,
+   "maxSpeed": 92,
+   "maxDrift": 0.8,
+   "offLine": 0,
+   "s": 1200,
+   "maxPreload": 0.96,
+   "maxSkid": 0.93,
+   "assist": 0.9,
+   "time": 79,
+   "points": 79.7,
+   "tricks": 8,
+   "landings": [
+    [
+     48,
+     1.06,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     194,
+     1.64,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     310,
+     1.32,
+     "clean",
+     [
+      "onefoot"
+     ]
+    ],
+    [
+     471,
+     1.82,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     585,
+     2.17,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     728,
+     1.5,
+     "clean",
+     [
+      "nohand"
+     ]
+    ],
+    [
+     886,
+     1.57,
+     "clean",
+     [
+      "barspin"
+     ]
+    ],
+    [
+     1126,
+     2.07,
+     "clean",
+     [
+      "onefoot"
+     ]
+    ]
+   ],
+   "passed": true,
+   "screen": "results",
+   "done": true
+  }
+ ]
+}

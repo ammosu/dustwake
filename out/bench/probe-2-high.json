@@ -1,0 +1,234 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "ms": 12
+    },
+    {
+      "ms": 505
+    },
+    {
+      "ms": 3
+    },
+    {
+      "ms": 45009
+    },
+    {
+      "ms": 32489
+    },
+    {
+      "ms": 1495
+    },
+    {
+      "ms": 7,
+      "result": {
+        "summary": {
+          "finished": true,
+          "frames": 4739,
+          "elapsedSec": 78.993,
+          "fps": 59.99,
+          "ms": {
+            "median": 16.6,
+            "p90": 17.7,
+            "p95": 18.1,
+            "p99": 18.6,
+            "max": 32
+          },
+          "cpu": {
+            "median": 1,
+            "p90": 1.3,
+            "p95": 1.4,
+            "p99": 1.7,
+            "max": 4.6
+          },
+          "calls": {
+            "median": 127,
+            "p90": 141,
+            "p95": 144,
+            "p99": 145,
+            "max": 152
+          },
+          "triangles": {
+            "median": 1603964,
+            "p90": 1707194,
+            "p95": 1728042,
+            "p99": 1771968,
+            "max": 1821069
+          },
+          "over20": 19,
+          "slowest": [
+            {
+              "ms": 32,
+              "cpu": 1,
+              "s": 746.324909595172,
+              "calls": 123,
+              "triangles": 1651515,
+              "programs": 25,
+              "air": true,
+              "pitch": 5.9
+            },
+            {
+              "ms": 30.399999976158142,
+              "cpu": 1,
+              "s": 219.6728967937209,
+              "calls": 141,
+              "triangles": 1711131,
+              "programs": 25,
+              "air": true,
+              "pitch": 5.7
+            },
+            {
+              "ms": 28.899999976158142,
+              "cpu": 1,
+              "s": 326.37946300513335,
+              "calls": 134,
+              "triangles": 1614882,
+              "programs": 25,
+              "air": true,
+              "pitch": -0.3
+            },
+            {
+              "ms": 28.700000047683716,
+              "cpu": 1,
+              "s": 212.11316895513897,
+              "calls": 136,
+              "triangles": 1648130,
+              "programs": 25,
+              "air": true,
+              "pitch": 5.9
+            },
+            {
+              "ms": 27.600000023841858,
+              "cpu": 0.8999999761581421,
+              "s": 503.9636337640994,
+              "calls": 125,
+              "triangles": 1659333,
+              "programs": 25,
+              "air": false,
+              "pitch": -0.7
+            },
+            {
+              "ms": 27.40000009536743,
+              "cpu": 0.9000000953674316,
+              "s": 611.2177639284238,
+              "calls": 125,
+              "triangles": 1786214,
+              "programs": 25,
+              "air": true,
+              "pitch": 12
+            },
+            {
+              "ms": 27.200000047683716,
+              "cpu": 1,
+              "s": 496.06922876012277,
+              "calls": 123,
+              "triangles": 1660151,
+              "programs": 25,
+              "air": true,
+              "pitch": 5.7
+            },
+            {
+              "ms": 26.299999952316284,
+              "cpu": 1.100000023841858,
+              "s": 909.2355466335404,
+              "calls": 123,
+              "triangles": 1599212,
+              "programs": 25,
+              "air": false,
+              "pitch": -0.5
+            }
+          ]
+        },
+        "state": {
+          "line": 2,
+          "s": 1200.0406820522767,
+          "x": 0.000047185580357243074,
+          "y": 0,
+          "time": 78.98333333334226,
+          "speed": 15.874640061409114,
+          "yaw": -0.00001283947578543497,
+          "pitch": -0.00019324629604073145,
+          "lean": 0.000022883056655218302,
+          "steer": 0.000029650369927514137,
+          "gaze": 0.0013915812810504522,
+          "grounded": true,
+          "surface": "dirt",
+          "skid": 0,
+          "slide": 0,
+          "front": 0,
+          "rear": 0,
+          "pedal": 0,
+          "crank": 235.7017247582352,
+          "wheel": 3640.318052442504,
+          "shift": 2.823324186595437e-61,
+          "preload": 0,
+          "compression": 0.007461581807098303,
+          "crouch": 0.015773985071694318,
+          "frontWheel": 3640.318052442504,
+          "rearWheel": 3636.6932723499117,
+          "frontRoll": 15.874640061409114,
+          "rearRoll": 15.874640061409114,
+          "rebound": 0.011249644174220723,
+          "lastGrade": 0,
+          "stuck": 0,
+          "frontSlide": 0,
+          "airTime": 0,
+          "crash": "",
+          "crashTime": 0,
+          "finished": true,
+          "vy": 0,
+          "flightSpeed": 12.824054159249913,
+          "heading": -0.00001283947578543497,
+          "airHeight": 0,
+          "wobble": 0,
+          "launch": 1126.0706601062732,
+          "landing": "clean",
+          "buffer": 0,
+          "lockedGrab": "",
+          "events": [
+            {
+              "type": "finish"
+            }
+          ],
+          "trick": "",
+          "trickPhase": 0,
+          "hold": 0,
+          "flip": 0,
+          "spin": 0,
+          "flipRate": 0,
+          "spinRate": 0,
+          "tilt": -0.0007952793536616348,
+          "airTricks": [
+            {
+              "name": "barspin",
+              "hold": 0
+            },
+            {
+              "name": "table",
+              "hold": 0
+            }
+          ],
+          "peakAir": 4.20862329461241,
+          "takeoffY": 16.23509775673139,
+          "bodyPitch": -0.00019324629604073145,
+          "flips": 0,
+          "spins": 0,
+          "flipIndex": 0,
+          "spinIndex": 0,
+          "tableTime": 0,
+          "rawSteer": 0.000028851787264821044,
+          "catchPose": null,
+          "contactSlip": null,
+          "takeoffSpeed": 14.318923856828068,
+          "pop": 1.5572294169360617,
+          "airLock": false,
+          "finishTime": 0
+        }
+      }
+    }
+  ],
+  "console": [],
+  "errors": [],
+  "shots": [],
+  "ms": 81574
+}

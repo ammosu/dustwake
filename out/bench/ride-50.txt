@@ -1,0 +1,82 @@
+﻿Honeycomb finished 77.16s in air 9.73s peak 78km/h max drift 0.38 half widths
+Crow’s Walk      10–24 m/s
+Sun Skip         10–20, 22.5–24 m/s
+Split Horn       10–24 m/s
+First Light      10–21, 23.5–24 m/s
+Ocher Bend       10–24 m/s
+Waxwing          10–21, 23.5–24 m/s
+Stepwell         10–24 m/s
+The Orchard      10–24 m/s
+Sweet Spot       10–18 m/s
+Twin Suns        10–22.5 m/s
+Brush Hook       10–24 m/s
+Moon Gate        10–20.5, 23.5–23.5 m/s
+Curtain Call     10–18 m/s
+Dust Bowl        10–24 m/s
+noise ±0.1 failures of 50 {}
+noise ±0.25 failures of 50 { 'Moon Gate': 1, 'Curtain Call': 1 }
+noise ±0.45 failures of 50 {
+  'Curtain Call': 4,
+  Stepwell: 5,
+  'Moon Gate': 3,
+  'First Light': 1,
+  Waxwing: 2,
+  'Sweet Spot': 4,
+  'Sun Skip': 2,
+  'Twin Suns': 1
+}
+Splinter finished 78.43s in air 10.10s peak 86km/h max drift 0.85 half widths
+Crow’s Walk      10–24 m/s
+Sun Skip         10–20, 22.5–24 m/s
+Split Horn       10–24 m/s
+Flint Flume      10–24 m/s
+Shear Line       10–22.5 m/s
+Blind Elbow      10–24 m/s
+Slate Slide      10–24 m/s
+The Needle       10–23.5 m/s
+Cut Glass        10–20.5, 23–24 m/s
+Shale Fan        10–24 m/s
+Dry Creek        11.5–18.5 m/s
+Echo Gate        10–24 m/s
+Talon            10–18.5 m/s
+Curtain Call     10–18 m/s
+Dust Bowl        10–24 m/s
+noise ±0.1 failures of 50 {}
+noise ±0.25 failures of 50 { 'Shear Line': 1, 'The Needle': 1 }
+noise ±0.45 failures of 50 {
+  'Cut Glass': 4,
+  'Shear Line': 8,
+  'The Needle': 4,
+  Talon: 3,
+  'Blind Elbow': 1,
+  'Sun Skip': 2,
+  'Curtain Call': 3,
+  'Dry Creek': 3
+}
+Gravewind finished 79.04s in air 12.36s peak 97km/h max drift 0.80 half widths
+Crow’s Walk      10–24 m/s
+Sun Skip         10–20, 22.5–24 m/s
+Split Horn       10–24 m/s
+Dead Air         10.5–20.5 m/s
+The Divide       15–21, 24–24 m/s
+Wake Wall        10–24 m/s
+Black Bell       10.5–20 m/s
+Rift Rider       10–18, 22.5–23 m/s
+Widow Peak       10–20.5 m/s
+Rust Knife       10–24 m/s
+The Mouth        16.5–21.5 m/s
+Last Chance      10–24 m/s
+Curtain Call     10–18 m/s
+Dust Bowl        10–24 m/s
+noise ±0.1 failures of 50 {}
+noise ±0.25 failures of 50 { 'Dead Air': 2, 'Black Bell': 1, 'Rift Rider': 1, 'The Divide': 1 }
+noise ±0.45 failures of 50 {
+  'The Mouth': 2,
+  'Widow Peak': 4,
+  'Black Bell': 9,
+  'Curtain Call': 1,
+  'Dead Air': 5,
+  'The Divide': 5,
+  'Sun Skip': 2,
+  'Rift Rider': 3
+}
